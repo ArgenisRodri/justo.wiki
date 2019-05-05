@@ -1,0 +1,13 @@
+- MVC para tener el código mas visible
+
+- volley para el consumo del webservice
+
+- reusable en el servicio de consumo de precios el volley
+
+- un modelo genérico de Item para que todos los productos extiendan de ahi y rehusar el código
+
+- una clase Business rules para tener el control de las reglas de negocio y por si se necesitan agregar mas
+en esta misma se hacen los cálculos dependiendo de la regla de negocio
+
+- es necesario agregar el tipo de regla de negocio al modelo nuevo que se agregue
+- GSON para la serializacion de las listas y pasarlas entre activities
